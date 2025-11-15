@@ -1,0 +1,1 @@
+# arctic-auto-detail
